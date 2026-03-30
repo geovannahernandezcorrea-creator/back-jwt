@@ -1,0 +1,41 @@
+.adm-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.adm-box {
+    width: 450px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 35px;
+    border-radius: 12px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.adm-box h2 {
+    margin-bottom: 20px;
+    color: #00ff88;
+}
+
+.adm-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.adm-box button {
+    background: #00ff88;
+    color: #000;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}

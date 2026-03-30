@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111; /* Fundo escuro */
+    color: white;           /* Texto branco */
+    font-family: sans-serif;
+}
+
+.main-content {
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
